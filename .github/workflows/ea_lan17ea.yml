@@ -59,7 +59,8 @@ jobs:
           client-id: ${{ secrets.AZUREAPPSERVICE_CLIENTID_0B4E7CA2963F49E88CAD63B16B5BE378 }}
           tenant-id: ${{ secrets.AZUREAPPSERVICE_TENANTID_4B5D8A169586481F80CFA9114E2FCEDB }}
           subscription-id: ${{ secrets.AZUREAPPSERVICE_SUBSCRIPTIONID_99D1B4E183AA4D198DADCD438725CD54 }}
-
+          allow-no-subscriptions: true
+          
       - name: 'Deploy to Azure Web App'
         uses: azure/webapps-deploy@v3
         id: deploy-to-webapp
